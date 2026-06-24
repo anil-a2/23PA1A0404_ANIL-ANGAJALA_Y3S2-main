@@ -1,0 +1,15 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-slack_lesser_than 0.00
+	-max_paths 20
+	-sort_by slack
+Design : axi_lite_regfile_pipe
+Version: U-2022.12-SP3
+Date   : Wed Jun 10 16:32:47 2026
+****************************************
+
+No paths with slack less than 0.00.
+
+1

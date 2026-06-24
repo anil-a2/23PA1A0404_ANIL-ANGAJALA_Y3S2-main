@@ -1,0 +1,385 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : axi_lite_regfile
+Version: T-2022.03-SP5-4
+Date   : Wed Jun 10 18:29:15 2026
+****************************************
+
+Operating Conditions: ss0p95v125c   Library: saed32rvt_ss0p95v125c
+Wire Load Model Mode: enclosed
+
+  Startpoint: rst_n (input port clocked by ideal_clock1)
+  Endpoint: s_axi_rdata_reg[22]
+            (rising edge-triggered flip-flop clocked by ideal_clock1)
+  Path Group: ideal_clock1
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  axi_lite_regfile   8000                  saed32rvt_ss0p95v125c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock ideal_clock1 (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     2.00       2.00 f
+  rst_n (in)                               0.00       2.00 f
+  U303/Y (NAND2X0_RVT)                     0.03       2.03 r
+  U90/Y (AND2X1_RVT)                       0.07       2.10 r
+  U88/Y (AND3X1_RVT)                       0.12       2.22 r
+  U330/Y (NBUFFX2_RVT)                     0.09       2.31 r
+  U41/Y (AO222X1_RVT)                      0.14       2.45 r
+  U40/Y (AO221X1_RVT)                      0.08       2.53 r
+  s_axi_rdata_reg[22]/D (DFFX1_RVT)        0.00       2.53 r
+  data arrival time                                   2.53
+
+  clock ideal_clock1 (rise edge)          10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  s_axi_rdata_reg[22]/CLK (DFFX1_RVT)      0.00      10.00 r
+  library setup time                      -0.05       9.95
+  data required time                                  9.95
+  -----------------------------------------------------------
+  data required time                                  9.95
+  data arrival time                                  -2.53
+  -----------------------------------------------------------
+  slack (MET)                                         7.42
+
+
+  Startpoint: rst_n (input port clocked by ideal_clock1)
+  Endpoint: s_axi_rdata_reg[8]
+            (rising edge-triggered flip-flop clocked by ideal_clock1)
+  Path Group: ideal_clock1
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  axi_lite_regfile   8000                  saed32rvt_ss0p95v125c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock ideal_clock1 (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     2.00       2.00 f
+  rst_n (in)                               0.00       2.00 f
+  U303/Y (NAND2X0_RVT)                     0.03       2.03 r
+  U90/Y (AND2X1_RVT)                       0.07       2.10 r
+  U88/Y (AND3X1_RVT)                       0.12       2.22 r
+  U330/Y (NBUFFX2_RVT)                     0.09       2.31 r
+  U69/Y (AO222X1_RVT)                      0.14       2.45 r
+  U68/Y (AO221X1_RVT)                      0.08       2.53 r
+  s_axi_rdata_reg[8]/D (DFFX1_RVT)         0.00       2.53 r
+  data arrival time                                   2.53
+
+  clock ideal_clock1 (rise edge)          10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  s_axi_rdata_reg[8]/CLK (DFFX1_RVT)       0.00      10.00 r
+  library setup time                      -0.05       9.95
+  data required time                                  9.95
+  -----------------------------------------------------------
+  data required time                                  9.95
+  data arrival time                                  -2.53
+  -----------------------------------------------------------
+  slack (MET)                                         7.42
+
+
+  Startpoint: rst_n (input port clocked by ideal_clock1)
+  Endpoint: s_axi_rdata_reg[7]
+            (rising edge-triggered flip-flop clocked by ideal_clock1)
+  Path Group: ideal_clock1
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  axi_lite_regfile   8000                  saed32rvt_ss0p95v125c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock ideal_clock1 (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     2.00       2.00 f
+  rst_n (in)                               0.00       2.00 f
+  U303/Y (NAND2X0_RVT)                     0.03       2.03 r
+  U90/Y (AND2X1_RVT)                       0.07       2.10 r
+  U88/Y (AND3X1_RVT)                       0.12       2.22 r
+  U330/Y (NBUFFX2_RVT)                     0.09       2.31 r
+  U71/Y (AO222X1_RVT)                      0.14       2.45 r
+  U70/Y (AO221X1_RVT)                      0.08       2.53 r
+  s_axi_rdata_reg[7]/D (DFFX1_RVT)         0.00       2.53 r
+  data arrival time                                   2.53
+
+  clock ideal_clock1 (rise edge)          10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  s_axi_rdata_reg[7]/CLK (DFFX1_RVT)       0.00      10.00 r
+  library setup time                      -0.05       9.95
+  data required time                                  9.95
+  -----------------------------------------------------------
+  data required time                                  9.95
+  data arrival time                                  -2.53
+  -----------------------------------------------------------
+  slack (MET)                                         7.42
+
+
+  Startpoint: rst_n (input port clocked by ideal_clock1)
+  Endpoint: s_axi_rdata_reg[6]
+            (rising edge-triggered flip-flop clocked by ideal_clock1)
+  Path Group: ideal_clock1
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  axi_lite_regfile   8000                  saed32rvt_ss0p95v125c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock ideal_clock1 (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     2.00       2.00 f
+  rst_n (in)                               0.00       2.00 f
+  U303/Y (NAND2X0_RVT)                     0.03       2.03 r
+  U90/Y (AND2X1_RVT)                       0.07       2.10 r
+  U88/Y (AND3X1_RVT)                       0.12       2.22 r
+  U330/Y (NBUFFX2_RVT)                     0.09       2.31 r
+  U73/Y (AO222X1_RVT)                      0.14       2.45 r
+  U72/Y (AO221X1_RVT)                      0.08       2.53 r
+  s_axi_rdata_reg[6]/D (DFFX1_RVT)         0.00       2.53 r
+  data arrival time                                   2.53
+
+  clock ideal_clock1 (rise edge)          10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  s_axi_rdata_reg[6]/CLK (DFFX1_RVT)       0.00      10.00 r
+  library setup time                      -0.05       9.95
+  data required time                                  9.95
+  -----------------------------------------------------------
+  data required time                                  9.95
+  data arrival time                                  -2.53
+  -----------------------------------------------------------
+  slack (MET)                                         7.42
+
+
+  Startpoint: rst_n (input port clocked by ideal_clock1)
+  Endpoint: s_axi_rdata_reg[5]
+            (rising edge-triggered flip-flop clocked by ideal_clock1)
+  Path Group: ideal_clock1
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  axi_lite_regfile   8000                  saed32rvt_ss0p95v125c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock ideal_clock1 (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     2.00       2.00 f
+  rst_n (in)                               0.00       2.00 f
+  U303/Y (NAND2X0_RVT)                     0.03       2.03 r
+  U90/Y (AND2X1_RVT)                       0.07       2.10 r
+  U88/Y (AND3X1_RVT)                       0.12       2.22 r
+  U330/Y (NBUFFX2_RVT)                     0.09       2.31 r
+  U75/Y (AO222X1_RVT)                      0.14       2.45 r
+  U74/Y (AO221X1_RVT)                      0.08       2.53 r
+  s_axi_rdata_reg[5]/D (DFFX1_RVT)         0.00       2.53 r
+  data arrival time                                   2.53
+
+  clock ideal_clock1 (rise edge)          10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  s_axi_rdata_reg[5]/CLK (DFFX1_RVT)       0.00      10.00 r
+  library setup time                      -0.05       9.95
+  data required time                                  9.95
+  -----------------------------------------------------------
+  data required time                                  9.95
+  data arrival time                                  -2.53
+  -----------------------------------------------------------
+  slack (MET)                                         7.42
+
+
+  Startpoint: rst_n (input port clocked by ideal_clock1)
+  Endpoint: s_axi_rdata_reg[4]
+            (rising edge-triggered flip-flop clocked by ideal_clock1)
+  Path Group: ideal_clock1
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  axi_lite_regfile   8000                  saed32rvt_ss0p95v125c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock ideal_clock1 (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     2.00       2.00 f
+  rst_n (in)                               0.00       2.00 f
+  U303/Y (NAND2X0_RVT)                     0.03       2.03 r
+  U90/Y (AND2X1_RVT)                       0.07       2.10 r
+  U88/Y (AND3X1_RVT)                       0.12       2.22 r
+  U330/Y (NBUFFX2_RVT)                     0.09       2.31 r
+  U77/Y (AO222X1_RVT)                      0.14       2.45 r
+  U76/Y (AO221X1_RVT)                      0.08       2.53 r
+  s_axi_rdata_reg[4]/D (DFFX1_RVT)         0.00       2.53 r
+  data arrival time                                   2.53
+
+  clock ideal_clock1 (rise edge)          10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  s_axi_rdata_reg[4]/CLK (DFFX1_RVT)       0.00      10.00 r
+  library setup time                      -0.05       9.95
+  data required time                                  9.95
+  -----------------------------------------------------------
+  data required time                                  9.95
+  data arrival time                                  -2.53
+  -----------------------------------------------------------
+  slack (MET)                                         7.42
+
+
+  Startpoint: rst_n (input port clocked by ideal_clock1)
+  Endpoint: s_axi_rdata_reg[3]
+            (rising edge-triggered flip-flop clocked by ideal_clock1)
+  Path Group: ideal_clock1
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  axi_lite_regfile   8000                  saed32rvt_ss0p95v125c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock ideal_clock1 (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     2.00       2.00 f
+  rst_n (in)                               0.00       2.00 f
+  U303/Y (NAND2X0_RVT)                     0.03       2.03 r
+  U90/Y (AND2X1_RVT)                       0.07       2.10 r
+  U88/Y (AND3X1_RVT)                       0.12       2.22 r
+  U330/Y (NBUFFX2_RVT)                     0.09       2.31 r
+  U79/Y (AO222X1_RVT)                      0.14       2.45 r
+  U78/Y (AO221X1_RVT)                      0.08       2.53 r
+  s_axi_rdata_reg[3]/D (DFFX1_RVT)         0.00       2.53 r
+  data arrival time                                   2.53
+
+  clock ideal_clock1 (rise edge)          10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  s_axi_rdata_reg[3]/CLK (DFFX1_RVT)       0.00      10.00 r
+  library setup time                      -0.05       9.95
+  data required time                                  9.95
+  -----------------------------------------------------------
+  data required time                                  9.95
+  data arrival time                                  -2.53
+  -----------------------------------------------------------
+  slack (MET)                                         7.42
+
+
+  Startpoint: rst_n (input port clocked by ideal_clock1)
+  Endpoint: s_axi_rdata_reg[2]
+            (rising edge-triggered flip-flop clocked by ideal_clock1)
+  Path Group: ideal_clock1
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  axi_lite_regfile   8000                  saed32rvt_ss0p95v125c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock ideal_clock1 (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     2.00       2.00 f
+  rst_n (in)                               0.00       2.00 f
+  U303/Y (NAND2X0_RVT)                     0.03       2.03 r
+  U90/Y (AND2X1_RVT)                       0.07       2.10 r
+  U88/Y (AND3X1_RVT)                       0.12       2.22 r
+  U330/Y (NBUFFX2_RVT)                     0.09       2.31 r
+  U81/Y (AO222X1_RVT)                      0.14       2.45 r
+  U80/Y (AO221X1_RVT)                      0.08       2.53 r
+  s_axi_rdata_reg[2]/D (DFFX1_RVT)         0.00       2.53 r
+  data arrival time                                   2.53
+
+  clock ideal_clock1 (rise edge)          10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  s_axi_rdata_reg[2]/CLK (DFFX1_RVT)       0.00      10.00 r
+  library setup time                      -0.05       9.95
+  data required time                                  9.95
+  -----------------------------------------------------------
+  data required time                                  9.95
+  data arrival time                                  -2.53
+  -----------------------------------------------------------
+  slack (MET)                                         7.42
+
+
+  Startpoint: rst_n (input port clocked by ideal_clock1)
+  Endpoint: s_axi_rdata_reg[1]
+            (rising edge-triggered flip-flop clocked by ideal_clock1)
+  Path Group: ideal_clock1
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  axi_lite_regfile   8000                  saed32rvt_ss0p95v125c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock ideal_clock1 (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     2.00       2.00 f
+  rst_n (in)                               0.00       2.00 f
+  U303/Y (NAND2X0_RVT)                     0.03       2.03 r
+  U90/Y (AND2X1_RVT)                       0.07       2.10 r
+  U88/Y (AND3X1_RVT)                       0.12       2.22 r
+  U330/Y (NBUFFX2_RVT)                     0.09       2.31 r
+  U83/Y (AO222X1_RVT)                      0.14       2.45 r
+  U82/Y (AO221X1_RVT)                      0.08       2.53 r
+  s_axi_rdata_reg[1]/D (DFFX1_RVT)         0.00       2.53 r
+  data arrival time                                   2.53
+
+  clock ideal_clock1 (rise edge)          10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  s_axi_rdata_reg[1]/CLK (DFFX1_RVT)       0.00      10.00 r
+  library setup time                      -0.05       9.95
+  data required time                                  9.95
+  -----------------------------------------------------------
+  data required time                                  9.95
+  data arrival time                                  -2.53
+  -----------------------------------------------------------
+  slack (MET)                                         7.42
+
+
+  Startpoint: rst_n (input port clocked by ideal_clock1)
+  Endpoint: s_axi_rdata_reg[0]
+            (rising edge-triggered flip-flop clocked by ideal_clock1)
+  Path Group: ideal_clock1
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  axi_lite_regfile   8000                  saed32rvt_ss0p95v125c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock ideal_clock1 (rise edge)           0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     2.00       2.00 f
+  rst_n (in)                               0.00       2.00 f
+  U303/Y (NAND2X0_RVT)                     0.03       2.03 r
+  U90/Y (AND2X1_RVT)                       0.07       2.10 r
+  U88/Y (AND3X1_RVT)                       0.12       2.22 r
+  U330/Y (NBUFFX2_RVT)                     0.09       2.31 r
+  U85/Y (AO222X1_RVT)                      0.14       2.45 r
+  U84/Y (AO221X1_RVT)                      0.08       2.53 r
+  s_axi_rdata_reg[0]/D (DFFX1_RVT)         0.00       2.53 r
+  data arrival time                                   2.53
+
+  clock ideal_clock1 (rise edge)          10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  s_axi_rdata_reg[0]/CLK (DFFX1_RVT)       0.00      10.00 r
+  library setup time                      -0.05       9.95
+  data required time                                  9.95
+  -----------------------------------------------------------
+  data required time                                  9.95
+  data arrival time                                  -2.53
+  -----------------------------------------------------------
+  slack (MET)                                         7.42
+
+
+1

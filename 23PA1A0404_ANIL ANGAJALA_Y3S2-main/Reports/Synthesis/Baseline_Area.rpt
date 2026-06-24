@@ -1,0 +1,31 @@
+ 
+****************************************
+Report : area
+Design : axi_lite_regfile
+Version: T-2022.03-SP5-4
+Date   : Wed Jun 10 18:29:15 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    saed32rvt_ss0p95v125c (File: /home/ece/ASICFULL/ASIC-Flow_labs_v1p4/library_32nm/SAED32_EDK/lib/stdcell_rvt/db_nldm/saed32rvt_ss0p95v125c.db)
+
+Number of ports:                          148
+Number of nets:                           579
+Number of cells:                          527
+Number of combinational cells:            319
+Number of sequential cells:               204
+Number of macros/black boxes:               0
+Number of buf/inv:                         35
+Number of references:                      19
+
+Combinational area:                796.741446
+Buf/Inv area:                       61.248706
+Noncombinational area:            1347.979820
+Macro/Black Box area:                0.000000
+Net Interconnect area:             508.164066
+
+Total cell area:                  2144.721266
+Total area:                       2652.885332
+1
