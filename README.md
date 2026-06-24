@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/677ccf83-3ce1-4baa-a2d6-bf1ebb6f2a9d" />📌 Experiment 5 — Talking to the SoC: AXI-Lite Slave Register File
+📌 Experiment 5 — Talking to the SoC: AXI-Lite Slave Register File
 📖 Project Overview
 This repository contains the complete RTL design, verification, synthesis, and Static Timing Analysis (STA) for a standard AXI4-Lite Slave Peripheral. The module exposes a memory-mapped space consisting of four 32-bit internal registers.
 
@@ -22,22 +22,29 @@ Note: Access to unmapped address spaces (e.g., 0x10) safely returns 32'h00000000
 (Note: The following images are generated directly from the Design Compiler schematic viewer and EDA logic simulator).
 
 1. Structural RTL Schematics
-Baseline Architecture Schematic:
+Baseline Architecture Schematic:<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3305f78b-b182-42ea-bcb0-eb8215662d4c" />
+
 
 
 Pipelined Architecture Schematic (Notice the explicit register boundary cut):
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/603f99b9-5f08-4a4f-abd1-820e9b39cf9e" />
+
 
 Pipelined Schematic
+
 
 2. Functional Verification Waveforms
 The testbench validates continuous read/write handshakes, overwrite persistence, and unmapped address safety bounds.
 
 Pipelined Read Transaction (Showing the 3-cycle ARVALID → RVALID latency):
 
-Pipelined Waveform
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/08bc366b-113b-4f05-ac35-bb2d74f62f78" />
+
 
 3. Scoreboard Simulation Console Logs
 Terminal Output
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9c429989-689b-4a1e-b96b-c776cba18312" />
+
 
 📊 Master Performance Comparison Matrix
 Data directly extracted from Synopsys Design Compiler Area and Timing (QoR) reports using the saed32rvt_ss0p95v125c library.
